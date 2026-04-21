@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Aurora Vitesse</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="cart-container">
+        <h1 class="cart-title">YOUR SHOPPING CART</h1>
+
+        <div class="cart-content">
+            <div class="cart-items">
+                
+                <div class="cart-item">
+                    <img src="https://images.unsplash.com/photo-1609521263047-f8f205293f24?auto=format&fit=crop&q=80&w=200" alt="Toyota">
+                    <div class="item-details">
+                        <h3>Yeni Toyota C-HR</h3>
+                        <p>Hybrid Technology - Black Interior</p>
+                    </div>
+                    <div class="item-quantity">
+                        <button class="qty-btn">-</button>
+                        <input type="number" value="1" min="1">
+                        <button class="qty-btn">+</button>
+                    </div>
+                    <div class="item-price">$35,000</div>
+                    <button class="remove-btn"><i class="fas fa-trash"></i></button>
+                </div>
+
+                <div class="cart-item">
+                    <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&q=80&w=200" alt="BMW">
+                    <div class="item-details">
+                        <h3>BMW M4 Coupe</h3>
+                        <p>Sport Edition - Carbon Fiber</p>
+                    </div>
+                    <div class="item-quantity">
+                        <button class="qty-btn">-</button>
+                        <input type="number" value="1" min="1">
+                        <button class="qty-btn">+</button>
+                    </div>
+                    <div class="item-price">$75,000</div>
+                    <button class="remove-btn"><i class="fas fa-trash"></i></button>
+                </div>
+
+                 <div class="cart-item">
+                    <img src="https://images.unsplash.com/photo-1600705722908-bab1e61c0b4d?auto=format&fit=crop&q=80&w=200" alt="Wheels">
+                    <div class="item-details">
+                        <h3>Premium Alloy Wheels</h3>
+                        <p>19" Matte Black</p>
+                    </div>
+                    <div class="item-quantity">
+                        <button class="qty-btn">-</button>
+                        <input type="number" value="4" min="1">
+                        <button class="qty-btn">+</button>
+                    </div>
+                    <div class="item-price">$2,400</div>
+                    <button class="remove-btn"><i class="fas fa-trash"></i></button>
+                </div>
+
+            </div>
+
+            <div class="cart-summary">
+                <h3>ORDER SUMMARY</h3>
+                
+                <div class="promo-code-box">
+                    <input type="text" placeholder="Enter Promo Code">
+                    <button>Apply</button>
+                </div>
+                
+                <div class="summary-line">
+                    <span>Subtotal</span>
+                    <span>$112,400</span>
+                </div>
+                <div class="summary-line">
+                    <span>Shipping</span>
+                    <span>Calculated at checkout</span>
+                </div>
+                <div class="summary-line">
+                    <span>Taxes (10%)</span>
+                    <span>$11,240</span>
+                </div>
+                
+                <hr>
+                
+                <div class="summary-line total">
+                    <span>Total</span>
+                    <span>$123,640</span>
+                </div>
+                
+                <button class="checkout-btn">PROCEED TO CHECKOUT</button>
+                <a href="index.html" class="continue-shopping">Continue Shopping</a>
+            </div>
+        </div>
+
+        <div class="recommended-section">
+            <h2 class="recommended-title">YOU MAY ALSO LIKE</h2>
+            <div class="recommended-grid">
+                
+                <div class="rec-card">
+                    <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&q=80&w=300" alt="Car Cover">
+                    <h4>Premium Car Cover</h4>
+                    <p>$150.00</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+
+                <div class="rec-card">
+                    <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&q=80&w=200" alt="BMW">
+                    <h4>3-Year Maintenance Plan</h4>
+                    <p>$1,200.00</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+
+                <div class="rec-card">
+                    <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&q=80&w=300" alt="Mats">
+                    <h4>All-Weather Floor Mats</h4>
+                    <p>$85.00</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <p>&copy; 2024 Aurora Vitesse. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

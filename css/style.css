@@ -1,0 +1,979 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+header {
+    width: 100%;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(235, 235, 235);
+    position: relative;
+}
+
+header .content .email {
+    width: 290px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .content .email i {
+    font-size: 12px;
+}
+
+header .content .shop {
+    width: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .content .shop a {
+    text-decoration: none;
+}
+
+header .content .shop h5 {
+    padding: 2px 5px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+nav {
+    width: 100%;
+    height: 11vh;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+nav .content .Boottom-header-left {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+nav .content,
+header .content {
+    width: 90%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .content {
+    width: 95%;
+}
+
+nav .content .Boottom-header-left .logo img {
+    width: 120px;
+    margin-right: 50px;
+}
+
+nav .content .Boottom-header-left .menu ul {
+    display: flex
+}
+
+nav .content .Boottom-header-left .menu ul li {
+    list-style: none;
+    margin: 0 10px;
+}
+
+nav .content .Boottom-header-left .menu ul li a {
+    color: black;
+    font-weight: 700;
+    text-decoration: none;
+    position: relative;
+    padding: 10px ;
+    overflow: hidden;
+    display: flex;
+}
+
+nav .content .Boottom-header-left .menu ul li a span {
+    width: 100%;
+    height: 3px;
+    border-radius: 5px;
+    background-color: rgb(255, 0, 0);
+    left: -100%;
+    position: absolute;
+    bottom: 0;
+    transition: .5s;
+}
+
+nav .content .Boottom-header-left .menu ul li a:hover span{
+    left: 0;
+}
+
+nav .content .search {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav .content .search img {
+    width: 60px;
+    padding: 0  10px;
+}
+
+nav .content .search i {
+    margin-left: 20px;
+}
+
+nav .content .search img:nth-child(2) {
+    width: 50px;
+    border-left: 1px solid black;
+}
+
+.nav-2-container {
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    justify-content: space-between;
+    overflow: hidden;
+    position: relative;
+}
+
+.nav-2-container .iki-nav {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-2-container .iki-nav menu ul {
+    perspective: 700px;
+}
+
+.nav-2-container .iki-nav menu ul .box {
+    position: relative;
+    width: 400px;
+    height: 60px;
+    margin: 20px;
+    transform-style: preserve-3d;
+    transition: transform .8s;
+}
+
+.nav-2-container .iki-nav menu ul .box:hover {
+    transform: rotateX(-180deg);
+}
+
+.nav-2-container .iki-nav menu ul .box .face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backface-visibility: hidden;
+}
+
+.nav-2-container .iki-nav menu ul .box li a {
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 900;
+    color: #ffffff;
+}
+
+.nav-2-container .iki-nav menu ul .box .bir {
+    background-color: rgb(55, 55, 55);
+}
+
+.nav-2-container .iki-nav menu ul .box .iki {
+    background: url("../img/1.jpg") center center/cover no-repeat;
+    transform: rotateX(180deg);
+}
+
+.nav-2-container .cards {
+    width: 70%;
+    position: relative;
+    flex-wrap: wrap;
+    margin-right: 30px;
+}
+
+.nav-2-container .cards .card-1 {
+    width: 100%;
+    height: 50%;
+    background: url("../img/CHR_Pre-Launch_Shot40.webp") center center/cover no-repeat;
+    border: 3px solid white;
+    overflow: hidden;
+}
+
+.nav-2-container .cards .card-1 .card-1-hover {
+    width: 700px;
+    height: 700px;
+    background-color: rgba(0, 0, 0, 0.493);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transform: translate(-700px, -200px);
+    color: #ffffff;
+    transition: transform 1s;
+}
+
+.nav-2-container .cards .card-1:hover .card-1-hover {
+    transform: translate(-40px, -200px);
+}
+
+.nav-2-container .cards .cards-2 {
+    width: 100%;
+    height: 50%;
+    display: flex;
+    border: 3px solid white;
+}
+
+.nav-2-container .cards .card-2 {
+    width: 50%;
+    height: 100%;
+    background: url("../img/toyota-professional-8.webp") center center/cover no-repeat;
+    border-right: 3px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.nav-2-container .cards .card-2 .card-2-hover,
+.nav-2-container .cards .card-3 .card-3-hover  {
+    width: 700px;
+    height: 300px;
+    background-color: rgba(0, 0, 0, 0.493);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 50%;
+    font-size: 10px;
+    color: #ffffff;
+    transform: translatey(300px);
+    transition: transform 1s;
+}
+
+.nav-2-container .cards .card-2 .card-2-hover h1,
+.nav-2-container .cards .card-3 .card-3-hover h1 {
+    position: relative;
+    bottom: 70px;
+}
+
+.nav-2-container .cards .card-2:hover .card-2-hover,
+.nav-2-container .cards .card-3:hover .card-3-hover {
+    transform: translateY(150px);
+}
+
+.nav-2-container .cards .card-3 {
+    width: 50%;
+    height: 100%;
+    background: url("../img/Toyota-Garanti-ON_.webp") center center/cover no-repeat;
+    border-left: 3px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.section2 {
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.section2 .content {
+    width: 98.2%;
+    height: 90%;
+    background: url("../img/a.webp") center center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.section2 .content img {
+    width: 250px;
+    margin: 0 20px;
+    border-radius: 20px;
+    animation: mjodi 2s infinite linear;
+}
+
+@keyframes mjodi {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(590px);
+    }
+}
+
+.section3 {
+    width: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section3 .card {
+
+    margin: 30px;
+    width: 350px;
+    height: 400px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+    flex-direction: column;
+    transition: .5s;
+    box-shadow: 0 0 10px 0 rgb(75, 75, 75);
+}
+
+.section3 .card .image {
+    width: 350px;
+    height: 300px;
+    position: relative;
+    top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: .3s;
+}
+
+.section3 .card .image img {
+    width: 100%;
+    transition: .3s;
+}
+
+.section3 .card .image:hover img {
+    transform: scale(1.1);
+}
+
+.section3 .titel {
+    width: 100%;
+    height: 20vh;
+    border-top: solid 1px black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #ededed;
+}
+
+.section3 .titel p {
+    margin: 10px;
+    font-size: 12px;
+}
+
+.section3 .titel li {
+    list-style: none;
+    border: 2px solid brown;
+    transform: translateY(-32px);
+    background-color: #ffffff;
+    width: 80px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    transition: .3s;
+    position: relative;
+    overflow: hidden;
+    background-color: rgb(255, 255, 255);
+}
+
+.section3 .titel li div {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: .7s;
+}
+
+.section3 .titel li .t1 {
+    transform: translateY(10px);
+}
+
+.section3 .titel li:hover .t1 {
+    transform: translateY(-30px);
+}
+
+.section3 .titel li .t2 {
+    transform: translateY(30px);
+}
+
+.section3 .titel li:hover .t2 {
+    transform: translateY(-10px);
+}
+
+.section3 .titel li a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+
+.section3 .titel li:hover {
+    background-color: brown;
+}
+
+.section3 .titel li:hover a {
+    color: #ffffff;
+}
+
+.section4 {
+    width: 100%;
+    height: 60vh;
+    margin: 50px 0;
+    background: url(../img/screen-0.jpg) center center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.section4 .content {
+    margin-left: 100px;
+}
+
+.section4 .content .text p {
+    color: #ffffff;
+    margin: 5px 0;
+}
+
+.section4 .content .text h1 {
+    color: #ffffff;
+    margin: 20px 0;
+}
+
+.section4 .content .bottum {
+    width: 280px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.section4 .content .bottum .li1 {
+    list-style: none;
+    width: 130px;
+    height: 40px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.section4 .content .bottum .li2 {
+    list-style: none;
+    width: 130px;
+    height: 40px;
+    background-color: brown;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.section4 .content .bottum .li1 a {
+    text-decoration: none;
+    color: #000000;
+}
+
+.section4 .content .bottum .li2 a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.section4 .bottum .li1:hover {
+    background-color: rgb(202, 196, 196);
+}
+
+.section4 .bottum .li2:hover {
+    background-color: rgb(210, 68, 68);
+}
+
+.section6 {
+    width: 100%;
+    height: 60vh;
+    background-color: rgb(255, 255, 255);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section6 .cards {
+    width: 80%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section6 .cards .card {
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.section6 .cards .card h1 {
+    color: #000000;
+}
+
+.section6 .cards .card a {
+    margin: 15px 0;
+    color: rgb(91, 91, 91);
+    text-decoration: none;
+}
+
+.section6 .cards .card a:hover {
+    text-decoration: underline;
+}
+
+/* --- Login Page Styles --- */
+
+/* نستخدم كلاس خاص للـ body لكي لا نؤثر على الصفحة الرئيسية */
+.login-body {
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Arial', sans-serif;
+}
+
+.login-container {
+    background-color: #fff;
+    width: 100%;
+    max-width: 420px;
+    padding: 50px 40px;
+    border: 1px solid #eee;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+}
+
+.login-logo {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.login-logo h1 {
+    margin: 0;
+    font-size: 2.2rem;
+    letter-spacing: 8px;
+    font-weight: 800;
+    color: #000;
+}
+
+.login-logo p {
+    margin: 0;
+    font-size: 0.7rem;
+    letter-spacing: 4px;
+    color: #888;
+}
+
+.login-form h2 {
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.input-group {
+    margin-bottom: 25px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #333;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    background-color: #fafafa;
+    font-size: 0.9rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #000;
+    background-color: #fff;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 16px;
+    background-color: #1a1a1a;
+    color: #fff;
+    border: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.login-btn:hover {
+    background-color: #444;
+}
+
+.form-footer {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.form-footer hr {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 20px 0;
+}
+
+.form-footer a {
+    color: #000;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.form-footer p {
+    font-size: 0.8rem;
+    color: #777;
+}
+
+/* الإعدادات الأساسية */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f5f5f7; /* لون رمادي أغمق قليلاً لتمييز العناصر */
+    color: #1a1a1a;
+}
+
+/* الحاوية الرئيسية */
+.cart-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.cart-title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    margin-top: 30px;
+    letter-spacing: 1px;
+    font-weight: 800;
+}
+
+.cart-content {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* قائمة المنتجات */
+.cart-items {
+    flex: 2;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.cart-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.cart-item img {
+    width: 140px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.item-details {
+    flex: 1;
+    margin-left: 25px;
+}
+
+.item-details h3 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+.item-details p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+.item-quantity {
+    display: flex;
+    align-items: center;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.qty-btn {
+    background: #fff;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.qty-btn:hover {
+    background: #f0f0f0;
+}
+
+.item-quantity input {
+    width: 50px;
+    text-align: center;
+    border: none;
+    border-left: 1px solid #e0e0e0;
+    border-right: 1px solid #e0e0e0;
+    font-size: 1rem;
+    padding: 10px 0;
+    outline: none;
+}
+
+.item-price {
+    font-weight: bold;
+    font-size: 1.3rem;
+    width: 120px;
+    text-align: right;
+    margin-left: 20px;
+}
+
+.remove-btn {
+    background: none;
+    border: none;
+    color: #ccc;
+    cursor: pointer;
+    font-size: 1.3rem;
+    margin-left: 30px;
+    transition: color 0.3s;
+}
+
+.remove-btn:hover {
+    color: #ff4757;
+}
+
+/* ملخص الطلب */
+.cart-summary {
+    flex: 1;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+    position: sticky;
+    top: 20px;
+}
+
+.cart-summary h3 {
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+}
+
+/* حقل كود الخصم */
+.promo-code-box {
+    display: flex;
+    margin-bottom: 25px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.promo-code-box input {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    outline: none;
+}
+
+.promo-code-box button {
+    background: #333;
+    color: #fff;
+    border: none;
+    padding: 0 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.summary-line {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    color: #666;
+}
+
+.summary-line.total {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #000;
+    margin-top: 20px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #e0e0e0;
+    margin: 20px 0;
+}
+
+.checkout-btn {
+    width: 100%;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 18px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    margin-top: 25px;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.checkout-btn:hover {
+    background-color: #333;
+}
+
+.continue-shopping {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #666;
+    text-decoration: underline;
+    font-size: 0.95rem;
+}
+
+/* قسم المنتجات المقترحة */
+.recommended-section {
+    margin-top: 80px;
+    margin-bottom: 50px;
+}
+
+.recommended-title {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.recommended-grid {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+.rec-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    flex: 1;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+}
+
+.rec-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.rec-card h4 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.rec-card p {
+    color: #666;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.add-to-cart-btn {
+    background: transparent;
+    border: 2px solid #000;
+    color: #000;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+.add-to-cart-btn:hover {
+    background: #000;
+    color: #fff;
+}
+
+/* تذييل الصفحة */
+.site-footer {
+    text-align: center;
+    padding: 30px;
+    background: #fff;
+    color: #666;
+    margin-top: 50px;
+    border-top: 1px solid #eaeaea;
+}
+
+/* استجابة للهواتف (Responsive) */
+@media (max-width: 900px) {
+    .cart-content {
+        flex-direction: column;
+    }
+    
+    .cart-items, .cart-summary {
+        width: 100%;
+    }
+    
+    .recommended-grid {
+        flex-direction: column;
+    }
+    
+    .cart-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    .item-details, .item-price, .remove-btn {
+        margin-left: 0;
+    }
+}
